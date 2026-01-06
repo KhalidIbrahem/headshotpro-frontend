@@ -2937,11 +2937,6 @@ Now that your deployment is working, consider:
 
 ---
 
-## 👨‍💻 About the Author
-
-**Mohamud Osman**  
-*Founder of Dugsiiye*
-
 **Connect with me:**
 
 - 🌐 **Website**: [QaraamiGen_Ai](QaraamiGen.Ai)
