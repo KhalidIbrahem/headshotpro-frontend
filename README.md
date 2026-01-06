@@ -1,8 +1,8 @@
-# 🚀 Complete Deployment Guide for Full Stack Dugsiiye Mentorship
+
 
 Welcome! 👋 This friendly guide will walk you through deploying a fullstack application (Next.js + Bun backend) using **GitHub Actions** for automatic deployment. 
 
-Don't worry if you're new to deployment - we'll explain everything step by step, and you can always come back to this guide whenever you need help!
+Don't worry if you're new to deployment - I'll explain everything step by step, and you can always come back to this guide whenever you need help!
 
 ---
 
@@ -2944,13 +2944,12 @@ Now that your deployment is working, consider:
 
 **Connect with me:**
 
-- 🌐 **Website**: [dugsiiye.com](https://dugsiiye.com)
-- 💻 **GitHub**: [@mchamoudadev](https://github.com/mchamoudadev)
-- 📺 **YouTube**: [@dugsiiye](https://youtube.com/@dugsiiye)
-- 💼 **LinkedIn**: [Mohamed Osman](https://linkedin.com/in/mchamoudadev)
-- 🐦 **X (Twitter)**: [@mchamoudadev](https://x.com/dugsiiye)
+- 🌐 **Website**: [QaraamiGen_Ai](QaraamiGen.Ai)
+- 💻 **GitHub**: [@KhalidIbrahem](https://github.com/KhalidIbrahem)
+- 💼 **LinkedIn**: [Khalid Ibrahim](https://www.linkedin.com/in/khalidibrahimabdi1/)
+- 🐦 **X (Twitter)**: [@khalid_ibrahm](https://x.com/khalid_ibrahm)
 
-**Visit [dugsiiye.com](https://dugsiiye.com) for more tutorials, projects, and full-stack software engineering content!**
+
 
 ---
 
